@@ -5,7 +5,7 @@ Email and password sign-in for the Notes web app. Single sign-on is out of scope
 
 ## 2. Sessions
 ### 2.1 Idle timeout
-A session expires after 30 minutes without a request. Any authenticated request extends it.
+A session expires after 12 hours without a request. Any authenticated request extends it.
 
 ### 2.2 Remember me
 There is no "remember me" option. Every session follows the idle timeout in 2.1.
