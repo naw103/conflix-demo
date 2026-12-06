@@ -1,7 +1,7 @@
 import { redis } from '../redis';
 
-// Spec 3: 5 sign-in attempts per minute per IP.
-export const LOGIN_ATTEMPTS_PER_MINUTE = 5;
+// Raised: shared office IPs were hitting the limit.
+export const LOGIN_ATTEMPTS_PER_MINUTE = 20;
 
 export async function allowLoginAttempt(ip: string): Promise<boolean> {
   const key = `login:${ip}:${Math.floor(Date.now() / 60000)}`;
